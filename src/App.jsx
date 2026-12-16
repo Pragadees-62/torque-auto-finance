@@ -1,6 +1,11 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import Loader from './components/Loader';
+import Showcase from './components/Showcase';
+import RevealScene from './components/RevealScene';
+import BikeBand from './components/BikeBand';
+import CtaPair from './components/CtaPair';
 import About from './components/About';
 import Vehicles from './components/Vehicles';
 import Services from './components/Services';
@@ -22,6 +27,7 @@ export default function App() {
   const [apply, setApply] = useState({ open: false, vehicle: null, plan: null });
   const [emiPreset, setEmiPreset] = useState(null);
   const [toast, setToast] = useState(null);
+  const [heroLoad, setHeroLoad] = useState(0);
   const toastTimer = useRef();
 
   const [showTop, setShowTop] = useState(false);
@@ -56,15 +62,20 @@ export default function App() {
 
   return (
     <>
+      <Loader progress={heroLoad} />
       <Navbar onApply={openApply} />
       <main>
-        <Hero onApply={openApply} />
+        <Hero onApply={openApply} onLoadProgress={setHeroLoad} />
+        <Showcase onApply={openApply} onDetails={setDetails} />
         <About />
         <Vehicles onDetails={setDetails} onApply={openApply} />
+        <BikeBand onApply={openApply} />
         <Services onApply={openApply} />
+        <RevealScene />
         <EmiCalculator preset={emiPreset} onApply={openApply} />
         <WhyUs onApply={openApply} />
         <Testimonials />
+        <CtaPair onApply={openApply} />
         <Contact notify={notify} />
       </main>
       <Footer onApply={openApply} />

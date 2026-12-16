@@ -18,14 +18,22 @@ export default function Footer({ onApply }) {
   };
   return (
     <footer className="footer">
-      <div className="container">
-        <div className="footer__cta">
-          <h2>Ready to ride? <span className="accent-text">Get approved today.</span></h2>
-          <button type="button" className="btn btn--primary btn--lg" onClick={() => onApply()}>
+      <div className="footer__band">
+        <svg className="footer__wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 0h1440v38c-240 44-480 52-720 22S240 18 0 52z" />
+        </svg>
+        <div className="container footer__cta">
+          <h2>Ready to ride? <span>Get approved today.</span></h2>
+          <button type="button" className="btn btn--dark btn--lg" onClick={() => onApply()}>
             <span className="btn__label">Apply for Finance</span>
             <span className="btn__icon"><Icon name="arrow" size={16} stroke={2.2} /></span>
           </button>
         </div>
+        <svg className="footer__wave footer__wave--bottom" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 0h1440v38c-240 44-480 52-720 22S240 18 0 52z" />
+        </svg>
+      </div>
+      <div className="container">
 
         <div className="footer__grid">
           <div className="footer__brand">

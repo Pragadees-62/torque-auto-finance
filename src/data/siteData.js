@@ -6,6 +6,8 @@ export const IMAGES = {
   about: img('1558981806-ec527fa84c39', 1400),
   aboutSecondary: img('1617814076367-b759c7d7e738', 900),
   cta: img('1603584173870-7f23fdae1b7a', 2000),
+  ctaBuy: img('1503376780353-7e6692767b70', 1200),
+  ctaExchange: img('1449426468159-d96dbf08f19f', 1200),
 };
 
 export const COMPANY = {
@@ -159,4 +161,21 @@ export const TESTIMONIALS = [
   { name: 'Mohammed Irfan', role: 'Used SUV finance', rating: 5, text: 'Their valuation on a pre-owned Fortuner was fair and transparent. Documents were picked up from my office. Very professional team.' },
   { name: 'Karthik Venkatesh', role: 'Royal Enfield Classic 350', rating: 4, text: 'Low down payment and a step-up EMI that suits my salary cycle. Delivery happened the same week I applied.' },
   { name: 'Divya Menon', role: 'Ford Mustang GT', rating: 5, text: 'Premium car, premium service. My relationship manager compared five lenders for me and negotiated the processing fee away.' },
+];
+
+/* Scroll-scrubbed footage (see public/media/CREDITS.txt). Swap for your own showroom frames later. */
+export const SEQUENCES = {
+  showroom: { path: '/media/showroom', count: 96 },
+  reveal: { path: '/media/reveal', count: 80 },
+};
+
+export const SHOWCASE_WORDS = ['Ride', 'Drive', 'Own', 'Dominate'];
+
+/* Callouts on the "built around your budget" scroll scene. x/y are % of the screen. */
+export const REVEAL_CALLOUTS = [
+  { at: 0.12, x: 14, y: 26, title: 'Low Down Payment', text: 'Start with as little as 10% of the on-road price.' },
+  { at: 0.3, x: 70, y: 22, title: 'Rates from 8.5% p.a.', text: 'Compared across 18+ banks & NBFCs for you.' },
+  { at: 0.48, x: 12, y: 64, title: 'Up to 84 Months', text: 'Stretch the tenure, shrink the EMI.' },
+  { at: 0.64, x: 68, y: 66, title: 'Insurance & RTO', text: 'Registration and insurance bundled in one loan.' },
+  { at: 0.8, x: 40, y: 14, title: '24-Hour Sanction', text: 'Apply today, collect the keys tomorrow.' },
 ];

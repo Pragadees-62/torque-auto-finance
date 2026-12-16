@@ -4,7 +4,8 @@ import { SERVICES } from '../data/siteData';
 
 export default function Services({ onApply }) {
   return (
-    <section id="services" className="section services">
+    <section id="services" className="section services section--light">
+      <svg className="wave wave--top" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h1440v38c-240 44-480 52-720 22S240 18 0 52z" /></svg>
       <div className="container">
         <SectionHeading
           align="center"
@@ -31,6 +32,7 @@ export default function Services({ onApply }) {
           ))}
         </div>
       </div>
+      <svg className="wave wave--bottom" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h1440v38c-240 44-480 52-720 22S240 18 0 52z" /></svg>
     </section>
   );
 }

@@ -34,3 +34,12 @@ src/
   backend, email service or CRM.
 - Company name, phone, WhatsApp number and address are sample values in `src/data/siteData.js`.
 - Vehicle photos load from Unsplash. Prices and specs are indicative sample data.
+
+## Cinematic scroll scenes
+
+- The hero (showroom fly-through) and the "Built around your budget" scene are image sequences in
+  `public/media/showroom/` and `public/media/reveal/`, drawn on a canvas frame-by-frame as you scroll
+  (`src/hooks/useFrameSequence.js`). The two-wheeler band plays `public/media/bike-loop.mp4`.
+- The footage is free Mixkit stock (see `public/media/CREDITS.txt`). To use your own showroom video:
+  `ffmpeg -i shop.mp4 -vf "fps=96/DURATION,scale=1280:-2" -c:v libwebp -quality 62 public/media/showroom/%03d.webp`
+  then set `count` in `SEQUENCES` in `src/data/siteData.js` to the number of frames.

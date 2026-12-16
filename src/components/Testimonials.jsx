@@ -52,7 +52,8 @@ export default function Testimonials() {
   }, [index, paused, scrollTo]);
 
   return (
-    <section id="testimonials" className="section testimonials">
+    <section id="testimonials" className="section testimonials section--light">
+      <svg className="wave wave--top" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h1440v38c-240 44-480 52-720 22S240 18 0 52z" /></svg>
       <div className="container">
         <div className="testimonials__head">
           <SectionHeading
@@ -110,6 +111,7 @@ export default function Testimonials() {
           </div>
         </div>
       </div>
+      <svg className="wave wave--bottom" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h1440v38c-240 44-480 52-720 22S240 18 0 52z" /></svg>
     </section>
   );
 }
