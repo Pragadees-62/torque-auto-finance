@@ -5,7 +5,7 @@ import { IMAGES, STATS } from '../data/siteData';
 import { scrollToId } from '../utils';
 
 const PILLARS = [
-  { icon: 'car', title: 'Easy Vehicle Financing', text: 'Pick a car or bike from our floor and we arrange the loan in the same visit.' },
+  { icon: 'car', title: 'Easy Vehicle Financing', text: 'Choose your car or bike from any dealer — we arrange the loan in one visit to our shop.' },
   { icon: 'sliders', title: 'Flexible EMI Options', text: 'Tenures from 12 to 84 months, with step-up and balloon structures.' },
   { icon: 'doc', title: 'Simple Application', text: 'Three documents, one form, one advisor. Approval often within the hour.' },
   { icon: 'headset', title: 'Customer-First Service', text: 'We compare 18+ lenders and work for you — not for the bank.' },
@@ -32,12 +32,12 @@ export default function About() {
           <div data-reveal>
             <span className="eyebrow">About Torque</span>
             <h2 className="section-title">
-              A showroom that <span className="accent-text">finances</span> the drive.
+              Your local partner for <span className="accent-text">vehicle finance.</span>
             </h2>
             <p className="section-text">
-              Torque Auto Finance began in 2010 as a single two-wheeler counter in Chennai. Today we pair a curated
-              showroom of new and certified pre-owned cars and motorcycles with in-house financing — so choosing your
-              vehicle and funding it happen in one place, with one team.
+              Torque Auto Finance is a vehicle finance shop in Cumbum, Theni. Whether you are buying a new bike, a
+              family car or a used vehicle from any dealer or private seller, we arrange the loan for you — explaining
+              every number, handling the paperwork and getting you on the road quickly.
             </p>
           </div>
 

@@ -35,11 +35,11 @@ src/
 - Company name, phone, WhatsApp number and address are sample values in `src/data/siteData.js`.
 - Vehicle photos load from Unsplash. Prices and specs are indicative sample data.
 
-## Cinematic scroll scenes
+## Cinematic video and scroll scenes
 
-- The hero (showroom fly-through) and the "Built around your budget" scene are image sequences in
-  `public/media/showroom/` and `public/media/reveal/`, drawn on a canvas frame-by-frame as you scroll
-  (`src/hooks/useFrameSequence.js`). The two-wheeler band plays `public/media/bike-loop.mp4`.
-- The footage is free Mixkit stock (see `public/media/CREDITS.txt`). To use your own showroom video:
-  `ffmpeg -i shop.mp4 -vf "fps=96/DURATION,scale=1280:-2" -c:v libwebp -quality 62 public/media/showroom/%03d.webp`
-  then set `count` in `SEQUENCES` in `src/data/siteData.js` to the number of frames.
+- The hero plays `public/media/hero-drive.mp4`, a 15-second looping drive video (set in `HERO_VIDEO` in
+  `src/data/siteData.js`). To use your own clip:
+  `ffmpeg -i myclip.mp4 -t 15 -an -vf scale=1280:-2 -c:v libx264 -crf 26 -movflags +faststart public/media/hero-drive.mp4`
+- The "Built around your budget" scene is an image sequence in `public/media/reveal/`, drawn on a canvas
+  frame-by-frame as you scroll (`src/hooks/useFrameSequence.js`). The two-wheeler band plays `public/media/bike-loop.mp4`.
+- All footage is free Mixkit stock (see `public/media/CREDITS.txt`).

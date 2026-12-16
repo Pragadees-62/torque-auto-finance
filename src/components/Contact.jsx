@@ -45,15 +45,15 @@ export default function Contact({ notify }) {
         <div className="contact__info">
           <SectionHeading
             eyebrow="Contact Us"
-            title={<>Visit the showroom or <span className="accent-text">talk to us</span></>}
-            text="Test ride, get a valuation, or just ask about EMIs. Our advisors respond within 30 minutes during business hours."
+            title={<>Visit our shop or <span className="accent-text">talk to us</span></>}
+            text="Check your loan eligibility, get a used-vehicle valuation, or just ask about EMIs. Call, WhatsApp or drop in at our shop in Cumbum."
           />
 
           <ul className="contact__list" data-reveal>
             <li>
               <span className="contact__icon"><Icon name="pin" /></span>
               <div>
-                <small>Showroom</small>
+                <small>Our Shop</small>
                 <a href={COMPANY.mapsHref} target="_blank" rel="noreferrer">{COMPANY.address[0]}<br />{COMPANY.address[1]}</a>
               </div>
             </li>

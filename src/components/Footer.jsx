@@ -38,7 +38,7 @@ export default function Footer({ onApply }) {
         <div className="footer__grid">
           <div className="footer__brand">
             <Logo />
-            <p>Premium cars and motorcycles with in-house financing. Choose your ride, pick your EMI, drive home.</p>
+            <p>Car and two-wheeler finance in Cumbum, Theni. New or used, from any dealer — choose your ride, pick your EMI, drive home.</p>
             <div className="footer__social">
               {SOCIAL.map((s) => (
                 <a key={s.name} href={s.href} target="_blank" rel="noreferrer" aria-label={s.name}>

@@ -23,9 +23,9 @@ export default function Vehicles({ onDetails, onApply }) {
       <div className="container">
         <div className="vehicles__head">
           <SectionHeading
-            eyebrow="The Showroom"
-            title={<>Featured <span className="accent-text">Vehicles</span></>}
-            text="Hand-picked machines, ready to finance. Every EMI shown is indicative on the listed down payment — tune it to your budget in the calculator."
+            eyebrow="Popular Choices"
+            title={<>Vehicles We <span className="accent-text">Finance</span></>}
+            text="Popular cars and bikes our customers finance. Prices are indicative ex-showroom figures — tune the EMI to your budget in the calculator."
           />
           <div className="filter" role="tablist" aria-label="Filter vehicles" data-reveal>
             {FILTERS.map((f) => (

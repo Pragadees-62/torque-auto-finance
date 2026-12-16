@@ -11,7 +11,7 @@ export default function WhyUs({ onApply }) {
           <SectionHeading
             eyebrow="Why Choose Us"
             title={<>Finance that moves at <span className="accent-text">your</span> speed</>}
-            text="We are a showroom first and a finance desk second — which means we care about getting you on the road, not about selling you a loan."
+            text="We are a local finance shop, not a faceless bank — you talk to the same person from application to the last EMI."
           />
           <div className="why__cta" data-reveal>
             <div className="why__cta-media img-zoom">

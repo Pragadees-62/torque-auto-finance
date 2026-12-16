@@ -13,13 +13,13 @@ export const IMAGES = {
 export const COMPANY = {
   name: 'Torque',
   suffix: 'Auto Finance',
-  phone: '+91 98765 43210',
-  phoneHref: 'tel:+919876543210',
-  whatsapp: '919876543210',
-  email: 'hello@torqueautofinance.in',
-  address: ['No. 48, Anna Salai, Teynampet', 'Chennai, Tamil Nadu 600018'],
+  phone: '+91 81240 00343',
+  phoneHref: 'tel:+918124000343',
+  whatsapp: '918124000343',
+  email: 'pragadees250t@gmail.com',
+  address: ['Sukkangel Patti Street', 'Cumbum, Theni, Tamil Nadu 625516'],
   hours: 'Mon – Sat: 9:30 AM – 8:00 PM · Sun: 10 AM – 2 PM',
-  mapsHref: 'https://maps.google.com/?q=Anna+Salai+Teynampet+Chennai',
+  mapsHref: 'https://maps.google.com/?q=Sukkangel+Patti+Street,+Cumbum,+Tamil+Nadu+625516',
 };
 
 export const NAV_LINKS = [
@@ -132,7 +132,7 @@ export const VEHICLES = [
 ];
 
 export const SERVICES = [
-  { icon: 'spark', title: 'New Vehicle Finance', text: 'Up to 90% on-road funding for brand-new cars and bikes, with dealer tie-ups for faster delivery.', points: ['Up to 90% funding', 'Tenure up to 7 years'] },
+  { icon: 'spark', title: 'New Vehicle Finance', text: 'Up to 90% on-road funding for brand-new cars and bikes, bought from any dealer or showroom.', points: ['Up to 90% funding', 'Tenure up to 7 years'] },
   { icon: 'refresh', title: 'Used Vehicle Finance', text: 'Certified pre-owned vehicles financed on fair valuation — inspected, verified and ready to drive.', points: ['Free valuation', 'Up to 80% funding'] },
   { icon: 'bike', title: 'Two-Wheeler Finance', text: 'Commuters to superbikes. Low down payment, same-day approval and paperwork-light process.', points: ['From ₹9,999 down', 'Same-day approval'] },
   { icon: 'car', title: 'Four-Wheeler Finance', text: 'Hatchbacks, SUVs and luxury sedans with competitive rates for salaried and self-employed buyers.', points: ['Rates from 8.5% p.a.', 'Salaried & business'] },
@@ -164,8 +164,9 @@ export const TESTIMONIALS = [
 ];
 
 /* Scroll-scrubbed footage (see public/media/CREDITS.txt). Swap for your own showroom frames later. */
+export const HERO_VIDEO = { src: '/media/hero-drive.mp4', poster: '/media/hero-drive-poster.jpg', duration: 15 };
+
 export const SEQUENCES = {
-  showroom: { path: '/media/showroom', count: 96 },
   reveal: { path: '/media/reveal', count: 80 },
 };
 

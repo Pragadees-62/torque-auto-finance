@@ -7,8 +7,8 @@ export default function CtaPair({ onApply }) {
   const cards = [
     {
       title: 'Looking for a vehicle?',
-      text: 'Browse the showroom and get an instant finance quote on any car or bike.',
-      cta: 'Browse Vehicles',
+      text: 'Tell us the car or bike you want — from any dealer — and get a finance quote the same day.',
+      cta: 'See Example EMIs',
       img: IMAGES.ctaBuy,
       action: () => scrollToId('vehicles'),
     },

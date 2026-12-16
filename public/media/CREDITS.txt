@@ -1,5 +1,7 @@
 Stock footage from Mixkit (https://mixkit.co), used under the Mixkit Free License (free for commercial use):
-- showroom/  : "Red luxury sports car with a spotlight" (mixkit.co video 35576)
+- hero-drive.mp4 : edit of "Luxury white sports car in the highway at sunset" (35540),
+                   "A red sports car traveling along a curvy asphalt road" (52427),
+                   "White sports cars traveling in a highway" (35230)
 - reveal/    : "Blue luxury sports car in a garage" (mixkit.co video 35577)
 - bike-loop  : "Wheels of a motorcycle traveling fast down a road" (mixkit.co video 39917)
 Replace these with footage of your own showroom when available (same frame counts, or update src/data/siteData.js).

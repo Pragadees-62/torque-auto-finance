@@ -289,44 +289,23 @@ p { margin: 0; }
 /* ================================================================
    HERO
    ================================================================ */
-.hero { position: relative; height: 420vh; background: #000; }
-.hero__sticky {
-  position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; isolation: isolate;
+.hero {
+  position: relative; isolation: isolate; overflow: hidden; background: #000;
+  min-height: 100vh; min-height: 100svh;
+  display: flex; align-items: center;
+  padding: calc(var(--nav-h) + 40px) 0 130px;
 }
-.hero__canvas, .reveal__canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; display: block; }
+.hero__video, .reveal__canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; display: block; object-fit: cover; }
 .hero__overlay {
   position: absolute; inset: 0; z-index: -1;
   background:
-    linear-gradient(90deg, rgba(8, 8, 8, calc(0.92 - var(--p) * 0.5)) 0%, rgba(8, 8, 8, calc(0.6 - var(--p) * 0.4)) 42%, rgba(8, 8, 8, 0.05) 75%, rgba(8, 8, 8, 0.25) 100%),
-    linear-gradient(0deg, rgba(8, 8, 8, 0.9) 0%, transparent 32%),
-    linear-gradient(180deg, rgba(8, 8, 8, 0.55) 0%, transparent 22%);
+    linear-gradient(90deg, rgba(8, 8, 8, 0.9) 0%, rgba(8, 8, 8, 0.6) 42%, rgba(8, 8, 8, 0.1) 78%, rgba(8, 8, 8, 0.3) 100%),
+    linear-gradient(0deg, rgba(8, 8, 8, 0.92) 0%, transparent 34%),
+    linear-gradient(180deg, rgba(8, 8, 8, 0.6) 0%, transparent 24%);
 }
-.hero__stage { position: relative; height: 100%; }
-.hero__content, .hero__caption {
-  position: absolute; left: 0; right: 0; top: 50%; translate: 0 -50%;
-  transition: opacity 0.15s linear;
-  will-change: opacity, transform;
-}
-.hero__content { top: 52%; }
-.hero__caption h2 {
-  font-family: var(--font-display); font-weight: 800; text-transform: uppercase;
-  font-size: clamp(44px, min(7vw, 11vh), 104px); line-height: 0.92;
-}
-.hero__caption p { margin-top: 18px; color: var(--text-2); max-width: 420px; font-size: 17px; }
-.hero__caption--right { left: auto; max-width: 560px; text-align: right; }
-.hero__caption--right p { margin-left: auto; }
-.hero__caption--right .eyebrow { flex-direction: row-reverse; }
-.hero__caption--stats { max-width: 640px; }
-.hero__caption--stats ul { list-style: none; padding: 0; margin: 28px 0 32px; display: flex; gap: 14px; flex-wrap: wrap; }
-.hero__caption--stats li {
-  padding: 16px 20px; border-radius: 14px; min-width: 130px;
-  background: rgba(255, 255, 255, 0.06); border: 1px solid var(--line-2);
-  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
-}
-.hero__caption--stats li strong { display: block; font-family: var(--font-display); font-size: 34px; line-height: 1; }
-.hero__caption--stats li span { font-size: 12px; color: var(--text-2); text-transform: uppercase; letter-spacing: 0.1em; }
-.hero__progress { position: absolute; right: 28px; top: 50%; height: 160px; width: 2px; translate: 0 -50%; background: var(--line-2); }
-.hero__progress span { position: absolute; inset: 0; background: var(--accent); transform-origin: top; }
+.hero__content { position: relative; }
+.hero__timeline { position: absolute; left: 0; right: 0; bottom: 49px; height: 2px; background: rgba(255, 255, 255, 0.08); z-index: 2; }
+.hero__timeline span { position: absolute; inset: 0; background: var(--accent); transform-origin: left; transition: transform 0.25s linear; }
 body.is-loading .anim-in { animation-play-state: paused; }
 .hero__badge {
   display: inline-flex; align-items: center; gap: 10px;
@@ -847,13 +826,9 @@ body.is-loading .anim-in { animation-play-state: paused; }
 }
 @media (max-width: 640px) {
   .container { width: min(100% - 36px, var(--container)); }
-  .hero { height: 360vh; }
-  .hero__overlay { background: linear-gradient(0deg, rgba(8,8,8,0.95) 0%, rgba(8, 8, 8, 0.7) 50%, rgba(8, 8, 8, 0.35) 100%); }
-  .hero__content { top: auto; bottom: 64px; translate: none; }
-  .hero__caption { top: auto; bottom: 80px; translate: none; }
-  .hero__caption--right { text-align: left; }
-  .hero__caption--right .eyebrow { flex-direction: row; }
-  .hero__progress { display: none; }
+  .hero { align-items: flex-end; padding: calc(var(--nav-h) + 24px) 0 84px; }
+  .hero__overlay { background: linear-gradient(0deg, rgba(8,8,8,0.96) 0%, rgba(8, 8, 8, 0.72) 55%, rgba(8, 8, 8, 0.3) 100%); }
+  .hero__video { object-position: 40% center; }
   .hero__ctas .btn { width: 100%; }
   .hero__highlights { margin-top: 36px; flex-direction: column; gap: 10px; }
   .hero__scroll { display: none; }
